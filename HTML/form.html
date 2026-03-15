@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <html lang="en">
+            <meta charset="UTF-8">
+
+        </head>
+        <body>
+            <h1>form details</h1>
+
+            <form>
+                <fieldset>
+                    <legend>Personal info</legend>
+                    <label for="fname"> First Name :</label>
+                    <input type="text" id="fname" name="fname" required autofocus
+                        placeholder="enter Full name">
+                    <p>
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email" 
+                            placeholder="abc@gmail.com">
+                    </p>
+                    <p>
+                        <label for="number"> Phone Number:</label>
+                        <input type="tel" id="number" name="number" value="+91 "
+                            placeholder="enter your number">
+                    </p>
+                    <p>
+                        <label for="dt">DOB:</label>
+                        <input type="date" id="DT" name="dt">
+                    </p>
+
+                    <p>
+
+                        <label for="address" >Address:</label>
+
+                        <textarea id="address" name="address"
+                            rows="3">enter your address</textarea>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Education details</legend>
+                    <p>Choose your favorite Web language:
+                        <input type="radio" id="html" name="favlang"
+                            value="HTML">
+                        <label for="html">HTML</label>
+                        <input type="radio" id="java" name="favlang"
+                            value="JAVA">
+                        <label for="java">JAVA</label>
+                        <input type="radio" id="js" name="favlang" value="js">
+                        <label for="js">JAVASCRIPT</label>
+                    </p>
+                    <p>Check all that you completed:
+
+                        <input type="checkbox" id="box1" name="box1">
+                        <label for="box1">10th</label>
+                        <input type="checkbox" id="box2" name="box2">
+                        <label for="box2">Inter</label>
+                        <input type="checkbox" id="box3" name="box3">
+                        <label for="box3">B.tech</label>
+                    </p>
+                    <p>
+                        <label for="stream">Select your stream :</label>
+                        <select id="stream" name="stream">
+                            <option value="select" selected> select
+                                below</option>
+                            <option value="CSE">CSE</option>
+                            <option value="IT">IT</option>
+                            <option value="ECE">ECE</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="percentage">Select percentage</label>
+                        <input list="percentage">
+                        <datalist id="percentage">
+                            <option value="O">100-90</option>
+                            <option value="A">90-80</option>
+
+                            <option value="B">70-80</option>
+                        </datalist>
+
+                    </p>
+                    <p>
+                        <label for="res">Resume :</label>
+                        <input type="file" id="res" name="res" >
+                    </p>
+
+                </fieldset>
+                <p>
+                    <input type="submit" onclick="alert('Data sent sucessfull')"
+                        value="Send Data">
+                    <input type="reset" value="Reset">
+                    <button type="button"
+                        onclick="alert('register sucessfull')">register</button>
+                </p>
+            </form>
+        </body>
+    </html>

@@ -1,0 +1,19 @@
+table, th, td {
+    border: 1px solid;
+  }
+
+ h1{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+ }
+
+ nav{
+  font-size: medium;
+  li{
+      color: rgb(77, 156, 107);
+  }
+ }
+
+ body{
+  background-color: rgb(212, 201, 207);
+ }

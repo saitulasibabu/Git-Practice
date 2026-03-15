@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h2> Change the <span style="color: blue;">JAVASCRIPT</span> to lowercase: <span id="demo"></span></h2>
+        <h2> Change the <span style="color: blue;">javascript</span> to lowercase: <span id="demo1"></span></h2>
+        <button type="button" onclick="lower()"> Click to convert to lowercase </button>
+        <br><button type="button" onclick="upper()" style="color: rgb(18, 20, 20); border-radius: 10px;">click for upper case</button>
+        <br><br><br>
+
+        <img id="car" title="selcet color" width="200" height="200"><br>
+        <button type="button" onclick="changeCarColor(2)" >  RED</button>
+        <button type="button" onclick="changeCarColor(0)"> blue </button>
+        
+        
+        
+        <script>
+            function lower()
+            {
+                document.getElementById("demo").innerHTML= "javascript";
+                document.getElementById("demo").style.fontSize="30px";
+
+            }
+
+            function upper()
+            {
+                document.getElementById('demo1').innerHTML="JAVASCRIPT"
+            } 
+
+            function changeCarColor(cl)
+            {
+                var pic;
+                if(cl==0)
+                {
+                    pic="blue.jpg";
+                }
+                else
+                {
+                    pic="redcar1.jpg"
+                }
+                document.getElementById("car").src=pic;
+
+
+            }
+            
+        </script>
+        
+    
+    
+    
+    
+    
+    </body>
+</html>
